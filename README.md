@@ -4,6 +4,16 @@ Programa para Windows que lê as peças do computador e recomenda o upgrade comp
 O usuário escolhe só **a peça** e **a finalidade** (jogos, escritório ou edição); notebook/desktop,
 tipo de memória, socket e slots são detectados automaticamente.
 
+## Telas
+
+| Recomendação de memória RAM | Recomendação de armazenamento |
+|---|---|
+| ![Recomendação de memória RAM para jogos](docs/prints/01_recomendacao_memoria.png) | ![Recomendação de SSD para jogos](docs/prints/02_recomendacao_armazenamento.png) |
+
+| Recomendação de placa-mãe (notebook) | Meu computador |
+|---|---|
+| ![Recomendação de placa-mãe de notebook](docs/prints/03_recomendacao_placa_mae.png) | ![Resumo do hardware detectado](docs/prints/04_meu_computador.png) |
+
 ## Como rodar
 
 Use um ambiente virtual só para este projeto. O `PyQt-Fluent-Widgets` (versão PyQt5) e o
@@ -57,3 +67,7 @@ python -m unittest
 - As notas 0–10 do catálogo são estimativas relativas, não benchmarks; especificações conferidas até 2025.
 - O Windows não informa o tamanho do slot M.2, slots livres de SSD nem a potência da fonte: o programa avisa para conferir.
 - A interface usa PyQt-Fluent-Widgets (GPLv3): uso interno é livre; distribuir para terceiros exige liberar o código sob GPL ou licença comercial do autor.
+
+## Licença
+
+Distribuído sob a licença [GNU GPL v3.0](LICENSE).
